@@ -2,7 +2,7 @@ Welcome to the keras_cv_attention_models wiki!
 ## 2021.10.09 under working
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
-- [ ] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
+- [x] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
 - [ ] [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others.
 ## Other PyTorch models
 - [ ] [Github microsoft/CvT](https://github.com/microsoft/CvT).
