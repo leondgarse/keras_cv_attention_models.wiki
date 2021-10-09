@@ -1,9 +1,14 @@
 Welcome to the keras_cv_attention_models wiki!
-## ToDo
-- [Github microsoft/CvT](https://github.com/microsoft/CvT)
-- [Github microsoft/CSWin-Transformer](https://github.com/microsoft/CSWin-Transformer)
-- [Github ShoufaChen/CycleMLP](https://github.com/ShoufaChen/CycleMLP)
-- [Github CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch)
-- [Github pengzhiliang/Conformer](https://github.com/pengzhiliang/Conformer)
-## Training
-- [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet)
+## 2021.10.09 under working
+- [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
+- [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
+- [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
+- [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others.
+## Other PyTorch models
+- [Github microsoft/CvT](https://github.com/microsoft/CvT).
+- [Github microsoft/CSWin-Transformer](https://github.com/microsoft/CSWin-Transformer).
+- [Github ShoufaChen/CycleMLP](https://github.com/ShoufaChen/CycleMLP).
+- [Github pengzhiliang/Conformer](https://github.com/pengzhiliang/Conformer).
+## Other interesting paper without official open source code
+- [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
+- [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
