@@ -5,6 +5,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
 - [ ] Update `HaloNet` and `BotNet` using `AotNet`, like `timm` using `byobnet` / `byoanet`.
 - [ ] [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others.
+- [ ] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) result.
 ## Other PyTorch models
 - [ ] [Github microsoft/CvT](https://github.com/microsoft/CvT).
 - [ ] [Github microsoft/CSWin-Transformer](https://github.com/microsoft/CSWin-Transformer).
