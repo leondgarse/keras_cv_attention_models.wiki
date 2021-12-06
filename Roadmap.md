@@ -1,4 +1,8 @@
 Welcome to the keras_cv_attention_models wiki!
+## 2021.12.06 under working
+- [ ] Port recent timm halonets and bonets.
+- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
+- [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
 ## 2021.10.25 under working
 - [x] Port [beit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [microsoft/beit](https://github.com/microsoft/unilm/tree/master/beit).
 - [x] Port [RegNetZ](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/resnet_family#regnetz) from [timm](https://github.com/rwightman/pytorch-image-models).
@@ -6,12 +10,10 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Update `HaloNet` / `BotNet` / `CotNet` / `ResNest` using `AotNet`, like `timm` using `byobnet` / `byoanet`.
 - [x] Port `BotNextECA26T` / `HaloNextECA26T` / `RegNetZ` / `HaloRegNetZB` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [x] Update imagenet training data augment `Randaug` / `RRC` / `cutmix` / `RandomErasing` and others according to [timm](https://github.com/rwightman/pytorch-image-models).
-- [ ] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) result.
-- [ ] Port model from [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others.
-- [ ] Port `RegNet` from [timm/models/regnet.py](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/regnet.py).
+- [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) result.
+- [ ] ~Port model from [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others~.
+- [x] Port `RegNet` from [timm/models/regnet.py](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/regnet.py).
 ## 2021.10.09 under working
-- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
-- [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
 - [x] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
 ## Other PyTorch models
 - [ ] [Github microsoft/CvT](https://github.com/microsoft/CvT).
