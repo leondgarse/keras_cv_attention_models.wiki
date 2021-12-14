@@ -1,7 +1,15 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2021.12.06 under working
 - [ ] Port recent timm halonets and botnets.
-- [ ] Clean code for imagenet training and readme document.
+  - [ ] eca_halonext26ts
+  - [ ] sebotnet33ts_256
+  - [ ] halonet50ts
+  - [ ] halo2botnet50ts_256
+  - [ ] regnetz_d8
+  - [ ] regnetz_e8
+  - [ ] vit_base_patch8_224
+- [x] Clean code for imagenet training.
+- [ ] Imagenet training readme document.
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
 ## 2021.10.25 under working
