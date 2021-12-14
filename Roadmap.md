@@ -1,10 +1,10 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2021.12.06 under working
-- [ ] Port recent timm halonets and botnets.
+- [ ] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
   - [x] sebotnet33ts_256
   - [x] halonet50ts
-  - [ ] halo2botnet50ts_256
+  - [x] halo2botnet50ts_256
   - [x] regnetz_d8
   - [x] regnetz_e8
   - [ ] vit_base_patch8_224
