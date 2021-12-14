@@ -1,12 +1,12 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2021.12.06 under working
 - [ ] Port recent timm halonets and botnets.
-  - [ ] eca_halonext26ts
-  - [ ] sebotnet33ts_256
-  - [ ] halonet50ts
+  - [x] eca_halonext26ts
+  - [x] sebotnet33ts_256
+  - [x] halonet50ts
   - [ ] halo2botnet50ts_256
-  - [ ] regnetz_d8
-  - [ ] regnetz_e8
+  - [x] regnetz_d8
+  - [x] regnetz_e8
   - [ ] vit_base_patch8_224
 - [x] Clean code for imagenet training.
 - [ ] Imagenet training readme document.
