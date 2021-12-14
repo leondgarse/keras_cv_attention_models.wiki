@@ -10,6 +10,7 @@ Welcome to the keras_cv_attention_models wiki!
   - [ ] vit_base_patch8_224
 - [x] Clean code for imagenet training.
 - [ ] Imagenet training readme document.
+- [ ] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A2` result.
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
 ## 2021.10.25 under working
@@ -19,7 +20,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Update `HaloNet` / `BotNet` / `CotNet` / `ResNest` using `AotNet`, like `timm` using `byobnet` / `byoanet`.
 - [x] Port `BotNextECA26T` / `HaloNextECA26T` / `RegNetZ` / `HaloRegNetZB` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [x] Update imagenet training data augment `Randaug` / `RRC` / `cutmix` / `RandomErasing` and others according to [timm](https://github.com/rwightman/pytorch-image-models).
-- [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) result.
+- [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A3` result.
 - [ ] ~Port model from [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others~.
 - [x] Port `RegNet` from [timm/models/regnet.py](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/regnet.py).
 ## 2021.10.09 under working
