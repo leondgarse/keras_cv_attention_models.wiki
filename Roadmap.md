@@ -10,6 +10,7 @@ Welcome to the keras_cv_attention_models wiki!
   - [ ] ~vit_base_patch8_224~
 - [x] Clean code for imagenet training.
 - [ ] Imagenet training readme document.
+- [ ] Merge [Github leondgarse/keras_efficientnet_v2](https://github.com/leondgarse/keras_efficientnet_v2).
 - [ ] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A2` result.
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
