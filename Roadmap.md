@@ -1,4 +1,14 @@
 Welcome to the keras_cv_attention_models wiki!
+## 2021.12.28 under working
+- [ ] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
+    | Model       | stem                      | res_MBConv block      | res_mhsa block        | res_ffn block                 |
+    | ----------- | ------------------------- | --------------------- | --------------------- | ----------------------------- |
+    | CoAtNet0_1  | conv,bn,gelu,conv         | prenorm bn + gelu, V2 | prenorm bn + gelu, V2 | bn,conv,gelu,conv             |
+    | CoAtNet0_2  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm bn, V1        | bn,conv,gelu,conv             |
+    | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
+- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
+- [ ] Imagenet training readme document.
+- [ ] `reload_model_weights_with_mismatch` for `HaloNet`.
 ## 2021.12.06 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
@@ -9,11 +19,11 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] regnetz_e8
   - [ ] ~vit_base_patch8_224~
 - [x] Clean code for imagenet training.
-- [ ] Imagenet training readme document.
-- [ ] Merge [Github leondgarse/keras_efficientnet_v2](https://github.com/leondgarse/keras_efficientnet_v2).
-- [ ] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A2` result.
-- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
-- [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch).
+- [x] Merge [Github leondgarse/keras_efficientnet_v2](https://github.com/leondgarse/keras_efficientnet_v2).
+- [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A2` result.
+- [x] Upload [Keras CoAtNet0](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) `160` `A3` result.
+- [x] Better support for `TFLite`. Add `model_surgery` functions for `TFLite` conversion, including `gelu` / `extract_pathes` / `group Conv2D`.
+- [ ] ~[Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch)~.
 ## 2021.10.25 under working
 - [x] Port [beit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [microsoft/beit](https://github.com/microsoft/unilm/tree/master/beit).
 - [x] Port [RegNetZ](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/resnet_family#regnetz) from [timm](https://github.com/rwightman/pytorch-image-models).
