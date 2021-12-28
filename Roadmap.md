@@ -5,7 +5,8 @@ Welcome to the keras_cv_attention_models wiki!
     | ----------- | ------------------------- | --------------------- | --------------------- | ----------------------------- |
     | CoAtNet0_1  | conv,bn,gelu,conv         | prenorm bn + gelu, V2 | prenorm bn + gelu, V2 | bn,conv,gelu,conv             |
     | CoAtNet0_2  | conv,bn,gelu,conv         | prenorm bn, V2        | prenorm bn, V2        | bn,conv,gelu,conv             |
-    | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
+    | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm bn, V1        | bn,conv,gelu,conv             |
+    | CoAtNet0_4  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] Imagenet training readme document.
 - [ ] `reload_model_weights_with_mismatch` for `HaloNet`.
