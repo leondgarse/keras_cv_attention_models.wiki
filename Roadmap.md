@@ -9,7 +9,7 @@ Welcome to the keras_cv_attention_models wiki!
     | CoAtNet0_4  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] Imagenet training readme document.
-- [ ] `reload_model_weights_with_mismatch` for `HaloNet`.
+- [x] `reload_model_weights_with_mismatch` for `HaloNet`.
 - [ ] Progressive training test.
 ## 2021.12.06 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
