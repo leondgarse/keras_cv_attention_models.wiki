@@ -27,7 +27,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A2` result.
 - [x] Upload [Keras CoAtNet0](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) `160` `A3` result.
 - [x] Better support for `TFLite`. Add `model_surgery` functions for `TFLite` conversion, including `gelu` / `extract_pathes` / `group Conv2D`.
-- [ ] ~[Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training or use architecture from [Github FlyEgle/CMT-pytorch](https://github.com/FlyEgle/CMT-pytorch)~.
+- [ ] ~[Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training~.
 ## 2021.10.25 under working
 - [x] Port [beit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [microsoft/beit](https://github.com/microsoft/unilm/tree/master/beit).
 - [x] Port [RegNetZ](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/resnet_family#regnetz) from [timm](https://github.com/rwightman/pytorch-image-models).
