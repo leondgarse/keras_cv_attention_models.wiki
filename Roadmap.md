@@ -10,7 +10,9 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] Imagenet training readme document.
 - [x] `reload_model_weights_with_mismatch` for `HaloNet`.
-- [ ] Progressive training test.
+- [x] Progressive training test on cifar10.
+- [ ] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
+- [ ] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 32`.
 ## 2021.12.06 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
