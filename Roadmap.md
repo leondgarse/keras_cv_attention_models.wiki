@@ -1,6 +1,6 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2021.12.28 under working
-- [ ] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
+- [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
     | Model       | stem                      | res_MBConv block      | res_mhsa block        | res_ffn block                 |
     | ----------- | ------------------------- | --------------------- | --------------------- | ----------------------------- |
     | CoAtNet0_1  | conv,bn,gelu,conv         | prenorm bn + gelu, V2 | prenorm bn + gelu, V2 | bn,conv,gelu,conv             |
@@ -12,7 +12,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] `reload_model_weights_with_mismatch` for `HaloNet`.
 - [x] Progressive training test on cifar10.
 - [ ] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
-- [ ] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 32`.
+- [ ] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 33`.
 ## 2021.12.06 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
