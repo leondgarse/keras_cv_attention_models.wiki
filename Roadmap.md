@@ -8,6 +8,7 @@ Welcome to the keras_cv_attention_models wiki!
     | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm bn, V1        | bn,conv,gelu,conv             |
     | CoAtNet0_4  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
+- [ ] CoATNet0 A3 with `drop_connect_rate=0.2`.
 - [ ] Imagenet training readme document.
 - [x] `reload_model_weights_with_mismatch` for `HaloNet`.
 - [x] Progressive training test on cifar10.
