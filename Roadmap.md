@@ -46,6 +46,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github microsoft/CSWin-Transformer](https://github.com/microsoft/CSWin-Transformer).
 - [ ] [Github ShoufaChen/CycleMLP](https://github.com/ShoufaChen/CycleMLP).
 - [ ] [Github pengzhiliang/Conformer](https://github.com/pengzhiliang/Conformer).
+- [ ] [Github LeapLabTHU/DAT](https://github.com/LeapLabTHU/DAT)
 ## Other interesting papers without official open source code
 - [ ] [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 - [ ] [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
