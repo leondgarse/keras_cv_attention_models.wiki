@@ -1,4 +1,8 @@
 Welcome to the keras_cv_attention_models wiki!
+## 2022.01.20 under working
+- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
+- [ ] Imagenet training readme document.
+- [ ] Trying COCO training...
 ## 2021.12.28 under working
 - [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
     | Model       | stem                      | res_MBConv block      | res_mhsa block        | res_ffn block                 |
@@ -7,13 +11,11 @@ Welcome to the keras_cv_attention_models wiki!
     | CoAtNet0_2  | conv,bn,gelu,conv         | prenorm bn, V2        | prenorm bn, V2        | bn,conv,gelu,conv             |
     | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm bn, V1        | bn,conv,gelu,conv             |
     | CoAtNet0_4  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
-- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
-- [ ] CoATNet0 A3 with `drop_connect_rate=0.2`.
-- [ ] Imagenet training readme document.
+- [x] CoATNet0 A3 with `drop_connect_rate=0.2`.
 - [x] `reload_model_weights_with_mismatch` for `HaloNet`.
 - [x] Progressive training test on cifar10.
-- [ ] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
-- [ ] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 33`.
+- [x] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
+- [x] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 33`.
 ## 2021.12.06 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
