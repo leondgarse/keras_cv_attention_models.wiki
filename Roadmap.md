@@ -1,7 +1,7 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
-- [x] COCO dataset load and `FocalLossWithBBox`.
+- [x] COCO dataset load and `FocalLossWithBbox`.
 - [x] set `anti_alias` as default `True` for train and test.
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] Imagenet training readme document.
