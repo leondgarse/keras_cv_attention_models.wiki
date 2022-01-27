@@ -1,17 +1,14 @@
 Welcome to the keras_cv_attention_models wiki!
 ## 2022.01.20 under working
+- [x] Upload `EfficientDet`.
+- [x] COCO dataset load and `FocalLossWithBBox`.
+- [x] set `anti_alias` as default `True` for train and test.
 - [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
 - [ ] Imagenet training readme document.
 - [ ] Trying COCO training...
 ## 2021.12.28 under working
 - [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
-    | Model       | stem                      | res_MBConv block      | res_mhsa block        | res_ffn block                 |
-    | ----------- | ------------------------- | --------------------- | --------------------- | ----------------------------- |
-    | CoAtNet0_1  | conv,bn,gelu,conv         | prenorm bn + gelu, V2 | prenorm bn + gelu, V2 | bn,conv,gelu,conv             |
-    | CoAtNet0_2  | conv,bn,gelu,conv         | prenorm bn, V2        | prenorm bn, V2        | bn,conv,gelu,conv             |
-    | CoAtNet0_3  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm bn, V1        | bn,conv,gelu,conv             |
-    | CoAtNet0_4  | conv,bn,gelu,conv         | prenorm bn, V1        | prenorm ln, V1        | ln,conv,gelu,conv             |
-- [x] CoATNet0 A3 with `drop_connect_rate=0.2`.
+- [x] CoATNet0 A3 with `drop_connect_rate=0.2` and `0.05`.
 - [x] `reload_model_weights_with_mismatch` for `HaloNet`.
 - [x] Progressive training test on cifar10.
 - [x] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
