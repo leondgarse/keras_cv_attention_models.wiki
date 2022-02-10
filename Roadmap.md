@@ -1,11 +1,17 @@
 Welcome to the keras_cv_attention_models wiki!
+## 2022.02.10 under working
+- [x] Update BEIT `MultiHeadRelativePositionalEmbedding` w/o transpose. **Be caution of this update if wanna reload own pre-trained `BEIT` / `CoAtNet` model**.
+- [x] Re-format model weights name with multiple input resolution.
+- [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
+- [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
+- [ ] COCO AP / AR evaluation.
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
 - [x] COCO dataset load and `FocalLossWithBbox`.
 - [x] set `anti_alias` as default `True` for train and test.
-- [ ] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training.
-- [ ] Imagenet training readme document.
-- [ ] Trying COCO training...
+- [x] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training CoAtNet0 224.
+- [x] Imagenet training readme document.
+- [x] Trying COCO training...
 ## 2021.12.28 under working
 - [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
 - [x] CoATNet0 A3 with `drop_connect_rate=0.2` and `0.05`.
