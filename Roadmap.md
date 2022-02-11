@@ -4,7 +4,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Re-format model weights names with multiple input resolutions.
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
-- [ ] COCO AP / AR evaluation.
+- [x] COCO AP / AR evaluation.
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
 - [x] COCO dataset load and `FocalLossWithBbox`.
