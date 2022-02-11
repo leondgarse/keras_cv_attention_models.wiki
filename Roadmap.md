@@ -8,7 +8,7 @@ Welcome to the keras_cv_attention_models wiki!
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
 - [x] COCO dataset load and `FocalLossWithBbox`.
-- [x] set `anti_alias` as default `True` for train and test. [imagenet#comparing-resize-methods-bicubic-or-bilinear](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/imagenet#comparing-resize-methods-bicubic-or-bilinear)
+- [x] set `anti_alias` as default `True` for train and test. [imagenet#comparing-resize-methods-bicubic-or-bilinear](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/imagenet#comparing-resize-methods-bicubic-or-bilinear).
 - [x] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training, CoAtNet0 224.
 - [x] Imagenet training readme document.
 - [x] Trying COCO training...
