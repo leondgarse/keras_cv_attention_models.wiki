@@ -2,9 +2,11 @@ Welcome to the keras_cv_attention_models wiki!
 ## 2022.02.10 under working
 - [x] Update BEIT `MultiHeadRelativePositionalEmbedding` w/o transpose. **Be caution of this update if wanna reload own pre-trained `BEIT` / `CoAtNet` model**.
 - [x] Re-format model weights names with multiple input resolutions.
+- [x] COCO AP / AR evaluation.
+- [ ] CoAtNet A3 160 + weight_decay excluding positional_embedding.
+- [ ] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
-- [x] COCO AP / AR evaluation.
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
 - [x] COCO dataset load and `FocalLossWithBbox`.
