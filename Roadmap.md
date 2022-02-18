@@ -7,10 +7,10 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] CoAtNet A3 160 + weight_decay excluding positional_embedding. Accuracy improved from `80.19` -> `80.50`.
 - [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 10 + weight_decay excluding positional_embedding. Accuracy improved from `81.99` -> `82.06`.
 - [x] Upload YOLOX model architecture and converted weights.
+- [x] YOLOX prediction.
 - [ ] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
-- [ ] YOLOX prediction.
 ## 2022.01.20 under working
 - [x] Upload `EfficientDet`.
 - [x] COCO dataset load and `FocalLossWithBbox`.
