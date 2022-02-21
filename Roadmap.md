@@ -4,6 +4,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
+- [ ] Port `efficientdet` weights from [automl efficientdet/Det-AdvProp](https://github.com/google/automl/blob/master/efficientdet/Det-AdvProp.md).
 - [ ] Port `efficientnetv2_ds` weights from [rwightman/efficientdet-pytorch](https://github.com/rwightman/efficientdet-pytorch).
 ## 2022.02.10 under working
 - [x] Update BEIT `MultiHeadRelativePositionalEmbedding` w/o transpose. **Be caution of this update if wanna reload own pre-trained `BEIT` / `CoAtNet` models**.
