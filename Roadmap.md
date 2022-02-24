@@ -1,8 +1,8 @@
 Welcome to the keras_cv_attention_models wiki!
 ## Current under working
 - [ ] YOLOX training strategy.
-  - [x] Share / rotate / translate bboxes.
-  - [ ] Mosaic augment.
+  - [x] Share / rotate / translate bboxes. - `2022.02.23`
+  - [x] Mosaic augment. - `2022.02.24`
   - [ ] Dynamically assign foreground / background.
 - [ ] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
