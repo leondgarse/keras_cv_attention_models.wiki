@@ -9,7 +9,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
 - [ ] Port `efficientdet` weights from [automl efficientdet/Det-AdvProp](https://github.com/google/automl/blob/master/efficientdet/Det-AdvProp.md).
 - [ ] Port `efficientnetv2_ds` weights from [rwightman/efficientdet-pytorch](https://github.com/rwightman/efficientdet-pytorch).
-## 2022.02.10 under working
+## 2022.02.20 under working
 - [x] Update BEIT `MultiHeadRelativePositionalEmbedding` w/o transpose. **Be caution of this update if wanna reload earlier own pre-trained `BEIT` / `CoAtNet` models**.
 - [x] Re-format model weights names with multiple input resolutions.
 - [x] COCO AP / AR evaluation.
