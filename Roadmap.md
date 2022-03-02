@@ -4,6 +4,7 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
   - [x] Mosaic augment. - `2022.02.24`
   - [x] Anchor free mode, dynamically assign foreground / background. - `2022.03.02`
+  - [ ] l1_target_loss / loss_iou / loss_obj / loss_cls.
   - [ ] Basic train test.
 - [ ] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
