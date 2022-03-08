@@ -6,7 +6,7 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] Anchor free mode, dynamically assign foreground / background. - `2022.03.02`
   - [x] l1_target_loss / loss_iou / loss_obj / loss_cls. - `2022.03.07`
   - [ ] Basic train test.
-- [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. 
+- [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. Accuracy improved from `82.06` -> `82.23`. - `2022.03.08`
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
 - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
 - [ ] `EfficientDetD0` training on COCO using anchor_free.
