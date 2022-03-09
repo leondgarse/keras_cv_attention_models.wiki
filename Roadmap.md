@@ -71,7 +71,8 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github facebookresearch/cait_models](https://github.com/facebookresearch/deit/blob/main/cait_models.py).
 - [ ] [Github UKPLab/sentence-transformers](https://github.com/UKPLab/sentence-transformers).
 - [ ] [Github Sense-X/UniFormer](https://github.com/Sense-X/UniFormer/tree/main/image_classification).
-- [ ] [Github Annbless/ViTAE](https://github.com/Annbless/ViTAE)
+- [ ] [Github Annbless/ViTAE](https://github.com/Annbless/ViTAE).
+- [ ] [Github liuruiyang98/dyna_mlp.py](https://github.com/liuruiyang98/Jittor-MLP/blob/main/models_pytorch/dyna_mlp.py).
 ## Other interesting papers without official open source code
 - [ ] [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 - [ ] [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
