@@ -1,11 +1,11 @@
 Welcome to the keras_cv_attention_models wiki!
 ## Current under working
-- [ ] YOLOX training strategy.
+- [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
   - [x] Mosaic augment. - `2022.02.24`
   - [x] Anchor free mode, dynamically assign foreground / background. - `2022.03.02`
   - [x] l1_target_loss / loss_iou / loss_obj / loss_cls. - `2022.03.07`
-  - [ ] Basic train test.
+  - [x] Basic train test. - `2022.03.13`
 - [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. Accuracy improved from `82.06` -> `82.23`. - `2022.03.08`
 - [x] Port [Keras UniFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/uniformer) from [Github Sense-X/UniFormer](https://github.com/Sense-X/UniFormer/tree/main/image_classification). - `2022.03.11`
 - [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
