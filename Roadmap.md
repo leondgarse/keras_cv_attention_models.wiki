@@ -73,6 +73,5 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github UKPLab/sentence-transformers](https://github.com/UKPLab/sentence-transformers).
 - [ ] [Github Annbless/ViTAE](https://github.com/Annbless/ViTAE).
 - [ ] [Github liuruiyang98/dyna_mlp.py](https://github.com/liuruiyang98/Jittor-MLP/blob/main/models_pytorch/dyna_mlp.py).
-## Other interesting papers without official open source code
-- [ ] [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
-- [ ] [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
+- [ ] [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
+- [ ] [Github timm/LCNET](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
