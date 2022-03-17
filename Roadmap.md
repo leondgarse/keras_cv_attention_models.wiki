@@ -75,3 +75,5 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 - [ ] [Github timm/LCNET](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
 - [ ] [Github ylingfeng/DynamicMLP](https://github.com/ylingfeng/DynamicMLP)
+- [ ] [Github microsoft/DynamicHead](https://github.com/microsoft/DynamicHead)
+- [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO)
