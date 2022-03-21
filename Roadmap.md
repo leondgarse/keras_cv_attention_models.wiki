@@ -18,8 +18,9 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. Accuracy improved from `82.06` -> `82.23`. - `2022.03.08`
 - [x] Port [Keras UniFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/uniformer) from [Github Sense-X/UniFormer](https://github.com/Sense-X/UniFormer/tree/main/image_classification). - `2022.03.11`
 - [x] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training, 305 epochs. - `2022.03.21`
-- [x] YOLOR model architecture and converted weights, `CSP` / `CSPX` / `P6` / `W6` / `E6` / `D6`.
-- [x] YOLOR anchors and prediction.
+- [x] YOLOR model architecture and converted weights, `CSP` / `CSPX`. - `2022.03.16`
+- [x] YOLOR anchors and prediction. - `2022.03.18`
+- [x] Port YOLOR weights `P6` / `W6` / `E6` / `D6`. - `2022.03.19`
 - [ ] ~Port `efficientdet` weights from [automl efficientdet/Det-AdvProp](https://github.com/google/automl/blob/master/efficientdet/Det-AdvProp.md)~.
 - [ ] ~Port `efficientnetv2_ds` weights from [rwightman/efficientdet-pytorch](https://github.com/rwightman/efficientdet-pytorch)~.
 ## 2022.02.20 under working~.
