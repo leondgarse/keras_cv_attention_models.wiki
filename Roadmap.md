@@ -1,5 +1,14 @@
 Welcome to the keras_cv_attention_models wiki!
 ## Current under working
+- [ ] COCO training.
+  - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0`.
+  - [ ] `EfficientDetD0` using anchor_free.
+  - [ ] `YOLOXTiny + anchor_free / anchors`.
+  - [ ] Data augment combination compare.
+- [ ] YOLOR training strategy.
+- [ ] Custom tfds dataset.
+- [ ] Port [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
+## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
   - [x] Mosaic augment. - `2022.02.24`
@@ -8,12 +17,12 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] Basic train test. - `2022.03.13`
 - [x] Fine-tune `CoAtNet A3 160` to 224 using magnitude 15. Accuracy improved from `82.06` -> `82.23`. - `2022.03.08`
 - [x] Port [Keras UniFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/uniformer) from [Github Sense-X/UniFormer](https://github.com/Sense-X/UniFormer/tree/main/image_classification). - `2022.03.11`
-- [ ] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training.
-- [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0` training on COCO.
-- [ ] `EfficientDetD0` training on COCO using anchor_free.
-- [ ] Port `efficientdet` weights from [automl efficientdet/Det-AdvProp](https://github.com/google/automl/blob/master/efficientdet/Det-AdvProp.md).
-- [ ] Port `efficientnetv2_ds` weights from [rwightman/efficientdet-pytorch](https://github.com/rwightman/efficientdet-pytorch).
-## 2022.02.20 under working
+- [x] [Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training, 305 epochs. - `2022.03.21`
+- [x] YOLOR model architecture and converted weights, `CSP` / `CSPX` / `P6` / `W6` / `E6` / `D6`.
+- [x] YOLOR anchors and prediction.
+- [ ] ~Port `efficientdet` weights from [automl efficientdet/Det-AdvProp](https://github.com/google/automl/blob/master/efficientdet/Det-AdvProp.md)~.
+- [ ] ~Port `efficientnetv2_ds` weights from [rwightman/efficientdet-pytorch](https://github.com/rwightman/efficientdet-pytorch).
+## 2022.02.20 under working~.
 - [x] Update BEIT `MultiHeadRelativePositionalEmbedding` w/o transpose. **Be caution of this update if wanna reload earlier own pre-trained `BEIT` / `CoAtNet` models**.
 - [x] Re-format model weights names with multiple input resolutions.
 - [x] COCO AP / AR evaluation.
@@ -72,7 +81,6 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github facebookresearch/cait_models](https://github.com/facebookresearch/deit/blob/main/cait_models.py).
 - [ ] [Github UKPLab/sentence-transformers](https://github.com/UKPLab/sentence-transformers).
 - [ ] [Github Annbless/ViTAE](https://github.com/Annbless/ViTAE).
-- [ ] [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 - [ ] [Github timm/LCNET](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
 - [ ] [Github ylingfeng/DynamicMLP](https://github.com/ylingfeng/DynamicMLP)
 - [ ] [Github microsoft/DynamicHead](https://github.com/microsoft/DynamicHead)
