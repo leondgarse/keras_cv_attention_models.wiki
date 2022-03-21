@@ -63,7 +63,6 @@ Welcome to the keras_cv_attention_models wiki!
 ## 2021.10.25 under working
 - [x] Port [beit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [microsoft/beit](https://github.com/microsoft/unilm/tree/master/beit).
 - [x] Port [RegNetZ](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/resnet_family#regnetz) from [timm](https://github.com/rwightman/pytorch-image-models).
-## 2021.10.14 under working
 - [x] Update `HaloNet` / `BotNet` / `CotNet` / `ResNest` using `AotNet`, like `timm` using `byobnet` / `byoanet`.
 - [x] Port `BotNextECA26T` / `HaloNextECA26T` / `RegNetZ` / `HaloRegNetZB` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [x] Update imagenet training data augment `Randaug` / `RRC` / `cutmix` / `RandomErasing` and others according to [timm](https://github.com/rwightman/pytorch-image-models).
