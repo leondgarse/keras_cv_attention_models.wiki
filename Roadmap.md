@@ -6,7 +6,7 @@ Welcome to the keras_cv_attention_models wiki!
   - [ ] `YOLOXTiny + anchor_free / anchors`.
   - [ ] Data augment combination compare.
 - [ ] YOLOR training strategy.
-  - [ ] Perspective and scale [random_perspective](https://github.com/WongKinYiu/yolor/blob/main/utils/datasets.py#L1143).
+  - [ ] Perspective and scale [random_perspective](https://github.com/WongKinYiu/yolor/blob/main/utils/datasets.py#L1142).
   - [ ] Anchor assign [build_targets](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L127).
   - [ ] BCE + Focal loss [compute_loss](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L62).
 - [ ] Custom tfds dataset.
