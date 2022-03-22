@@ -7,6 +7,8 @@ Welcome to the keras_cv_attention_models wiki!
   - [ ] Data augment combination compare.
 - [ ] YOLOR training strategy.
   - [ ] Perspective and scale [random_perspective](https://github.com/WongKinYiu/yolor/blob/main/utils/datasets.py#L1143).
+  - [ ] Anchor assign [build_targets](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L127).
+  - [ ] BCE + Focal loss [compute_loss](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L62).
 - [ ] Custom tfds dataset.
 - [ ] Port [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 ## 2022.03.21 under working
