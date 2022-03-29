@@ -10,9 +10,10 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] Anchor assign [build_targets](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L127). - `2022.03.25`
   - [x] BCE + Focal loss [compute_loss](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L62). - `2022.03.25`
   - [ ] Basic train test.
-- [ ] Custom tfds dataset.
+- [x] Training custom dataset. - `2022.03.29`
 - [ ] Port [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
-- [ ] Fix YOLOX / YOLOR COCO evaluation.
+- [x] Fix YOLOX COCO evaluation. - `2022.03.28`
+- [ ] Fix YOLOR COCO evaluation.
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
