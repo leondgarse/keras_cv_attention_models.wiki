@@ -11,8 +11,8 @@ Welcome to the keras_cv_attention_models wiki!
   - [x] BCE + Focal loss [compute_loss](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L62). - `2022.03.25`
   - [ ] Basic train test.
 - [x] Training custom dataset. - `2022.03.29`
-- [ ] Port [Github apple/mobilevit.md](https://github.com/apple/ml-cvnets/blob/main/examples/README-mobilevit.md). [PDF 2110.02178 MOBILEVIT: LIGHT-WEIGHT, GENERAL-PURPOSE, AND MOBILE-FRIENDLY VISION TRANSFORMER](https://arxiv.org/pdf/2110.02178.pdf).
 - [x] Port [WaveMLP](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mlp_family#wavemlp) from [Github huawei-noah/wavemlp_pytorch](https://github.com/huawei-noah/CV-Backbones/tree/master/wavemlp_pytorch). - `2022.03.30`
+- [x] Port [Keras MobileViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets/mobilevit](https://github.com/apple/ml-cvnets/blob/main/cvnets/models/classification/mobilevit.py). - `2022.04.02`
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [ ] Fix YOLOR COCO evaluation.
 ## 2022.03.21 under working
