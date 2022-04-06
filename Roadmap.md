@@ -14,7 +14,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port [Keras WaveMLP](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mlp_family#wavemlp) from [Github huawei-noah/wavemlp_pytorch](https://github.com/huawei-noah/CV-Backbones/tree/master/wavemlp_pytorch). - `2022.03.30`
 - [x] Port [Keras MobileViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets/mobilevit](https://github.com/apple/ml-cvnets/blob/main/cvnets/models/classification/mobilevit.py). - `2022.04.02`
 - [x] Port from `timm`: `regnety_040` / `regnety_064` / `regnety_080` / `regnetz_c16_evos` / `regnetz_d8_evos`. - `2022.04.05`
-- [ ] [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py).
+- [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) from [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py).
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [ ] Fix YOLOR COCO evaluation.
 ## 2022.03.21 under working
