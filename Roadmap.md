@@ -16,7 +16,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port from `timm`: `regnety_040` / `regnety_064` / `regnety_080` / `regnetz_c16_evos` / `regnetz_d8_evos`. - `2022.04.05`
 - [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) from [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py). - `2022.04.06`
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
-- [ ] Fix YOLOR COCO evaluation.
+- [x] Fix YOLOR COCO evaluation. - `2022.04.11`
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
