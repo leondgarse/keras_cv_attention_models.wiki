@@ -94,3 +94,4 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github ylingfeng/DynamicMLP](https://github.com/ylingfeng/DynamicMLP)
 - [ ] [Github microsoft/DynamicHead](https://github.com/microsoft/DynamicHead)
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO)
+- [ ] [Github dingmyu/davit](https://github.com/dingmyu/davit)
