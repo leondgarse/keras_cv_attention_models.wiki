@@ -17,6 +17,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) from [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py). - `2022.04.06`
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [x] Fix YOLOR COCO evaluation. - `2022.04.11`
+- [ ] Port from timm: [mobilenetv3 / fbnetv3 / lcnet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
@@ -90,7 +91,6 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github facebookresearch/cait_models](https://github.com/facebookresearch/deit/blob/main/cait_models.py).
 - [ ] [Github UKPLab/sentence-transformers](https://github.com/UKPLab/sentence-transformers).
 - [ ] [Github Annbless/ViTAE](https://github.com/Annbless/ViTAE).
-- [ ] [Github timm/LCNET](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
 - [ ] [Github ylingfeng/DynamicMLP](https://github.com/ylingfeng/DynamicMLP)
 - [ ] [Github microsoft/DynamicHead](https://github.com/microsoft/DynamicHead)
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO)
