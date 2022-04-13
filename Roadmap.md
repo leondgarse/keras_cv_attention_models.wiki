@@ -17,7 +17,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) from [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py). - `2022.04.06`
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [x] Fix YOLOR COCO evaluation. - `2022.04.11`
-- [x] Port from timm: [mobilenetv3 / fbnetv3 / lcnet / tinynet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). - `2022.04.13`
+- [x] Port from timm: [mobilenetv3 / fbnetv3 / lcnet / tinynet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). `LCNet150 / LCNet200 / LCNet250` from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas) - `2022.04.13`
 - [ ] `CMTTiny` fine-tune 224.
 - [ ] `aotnet50 + evonorm + A3` training test.
 - [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
