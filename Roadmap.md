@@ -18,6 +18,9 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [x] Fix YOLOR COCO evaluation. - `2022.04.11`
 - [ ] Port from timm: [mobilenetv3 / fbnetv3 / lcnet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). [PDF 2109.15099 PP_LCNET: A Lightweight CPU Convolutional Neutral Network](https://arxiv.org/pdf/2109.15099.pdf).
+- [ ] `CMTTiny` fine-tune 224.
+- [ ] `aotnet50 + evonorm + A3` training test.
+- [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
