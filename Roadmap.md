@@ -20,8 +20,9 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port from timm: [mobilenetv3 / fbnetv3 / lcnet / tinynet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). `LCNet150 / LCNet200 / LCNet250` from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas) - `2022.04.13`
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [ ] `CMTTiny` fine-tune 224.
-- [ ] `aotnet50 + evonorm + A3` training test.
+- [x] `aotnet50 + evonorm + A3` training test. Accuracy improved from basic `78.47` -> `78.66` on `224`. - `2022.04.18`
 - [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
+- [ ] Retrain `CoAtNet0` using `vv_dim = key_dim`, 160 and 224.
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
