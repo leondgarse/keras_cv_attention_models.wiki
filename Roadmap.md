@@ -101,3 +101,4 @@ Welcome to the keras_cv_attention_models wiki!
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO).
 - [ ] [Github dingmyu/davit](https://github.com/dingmyu/davit).
 - [ ] [Github hustvl/TopFormer](https://github.com/hustvl/TopFormer).
+- [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
