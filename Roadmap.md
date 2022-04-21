@@ -4,6 +4,8 @@ Welcome to the keras_cv_attention_models wiki!
   - [ ] `YOLOXTiny` basic testing data augment methods, color related, `randaug` / `autoaug` / `random_hsv` / `random_hsv + random_contrast`.
   - [ ] `YOLOXTiny` basic testing data augment methods, positional related, `t` / `tx` / `rtsx` / `txr` / `txs`.
   - [ ] `YOLOXTiny` anchors test, `anchor_free` / `yolor` / `efficientdet`.
+  - [ ] `YOLOXTiny` optimizer test, `adamw` / `lamb` / `sgdw`.
+  - [ ] `YOLOXTiny` rescale_mode test, `tf` / `torch` / `raw01`.
   - [ ] `EfficientDetD0` anchors test, `anchor_free` / `yolor` / `efficientdet`.
   - [ ] `EfficientDetD0 + EfficientNetV2B0`.
 - [ ] `CMTTiny` fine-tune 224.
