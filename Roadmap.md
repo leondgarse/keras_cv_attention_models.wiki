@@ -1,15 +1,21 @@
 Welcome to the keras_cv_attention_models wiki!
 ## Current under working
 - [ ] COCO training.
-  - [ ] `EfficientDetD0` / `EfficientDetD0 + EfficientNetV2B0`.
-  - [ ] `EfficientDetD0` using anchor_free.
-  - [ ] `YOLOXTiny + anchor_free / anchors`.
-  - [ ] Data augment combination compare.
-- [ ] YOLOR training strategy.
+  - [ ] `YOLOXTiny` basic testing data augment methods, color related, `randaug` / `autoaug` / `random_hsv` / `random_hsv + random_contrast`.
+  - [ ] `YOLOXTiny` basic testing data augment methods, positional related, `t` / `tx` / `rtsx` / `txr` / `txs`.
+  - [ ] `YOLOXTiny` anchors test, `anchor_free` / `yolor` / `efficientdet`.
+  - [ ] `EfficientDetD0` anchors test, `anchor_free` / `yolor` / `efficientdet`.
+  - [ ] `EfficientDetD0 + EfficientNetV2B0`.
+- [ ] `CMTTiny` fine-tune 224.
+- [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
+- [ ] Retrain `CoAtNet0` using `vv_dim = key_dim`, 160 and 224.
+## 2022.04.20 under working
+- [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
+- [x] YOLOR training strategy.
   - [x] Perspective and scale [random_perspective](https://github.com/WongKinYiu/yolor/blob/main/utils/datasets.py#L1142). - `2022.03.25`
   - [x] Anchor assign [build_targets](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L127). - `2022.03.25`
   - [x] BCE + Focal loss [compute_loss](https://github.com/WongKinYiu/yolor/blob/main/utils/loss.py#L62). - `2022.03.25`
-  - [ ] Basic train test.
+  - [x] Basic train test. - `2022.04.19`
 - [x] Training custom dataset. - `2022.03.29`
 - [x] Port [Keras WaveMLP](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mlp_family#wavemlp) from [Github huawei-noah/wavemlp_pytorch](https://github.com/huawei-noah/CV-Backbones/tree/master/wavemlp_pytorch). - `2022.03.30`
 - [x] Port [Keras MobileViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets/mobilevit](https://github.com/apple/ml-cvnets/blob/main/cvnets/models/classification/mobilevit.py). - `2022.04.02`
@@ -18,11 +24,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [x] Fix YOLOR COCO evaluation. - `2022.04.11`
 - [x] Port from timm: [mobilenetv3 / fbnetv3 / lcnet / tinynet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). `LCNet150 / LCNet200 / LCNet250` from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas) - `2022.04.13`
-- [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
-- [ ] `CMTTiny` fine-tune 224.
 - [x] `aotnet50 + evonorm + A3` training test. Accuracy improved from basic `78.47` -> `78.66` on `224`. - `2022.04.18`
-- [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
-- [ ] Retrain `CoAtNet0` using `vv_dim = key_dim`, 160 and 224.
 ## 2022.03.21 under working
 - [x] YOLOX training strategy.
   - [x] Share / rotate / translate bboxes. - `2022.02.23`
