@@ -1,5 +1,5 @@
 Welcome to the keras_cv_attention_models wiki!
-## Current under working
+## Currently under working
 - [ ] COCO training.
   - [ ] `YOLOXTiny` basic testing data augment methods, color related, `randaug` / `autoaug` / `random_hsv` / `random_hsv + random_contrast`.
   - [ ] `YOLOXTiny` basic testing data augment methods, positional related, `t` / `tx` / `rtsx` / `txr` / `txs`.
