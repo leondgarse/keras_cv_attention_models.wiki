@@ -23,6 +23,7 @@ Welcome to the keras_cv_attention_models wiki!
 - [x] Port [Keras MobileViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets/mobilevit](https://github.com/apple/ml-cvnets/blob/main/cvnets/models/classification/mobilevit.py). - `2022.04.02`
 - [x] Port from `timm`: `regnety_040` / `regnety_064` / `regnety_080` / `regnetz_c16_evos` / `regnetz_d8_evos`. - `2022.04.05`
 - [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) from [timm swin_transformer_v2_cr](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/swin_transformer_v2_cr.py). - `2022.04.06`
+- [x] Port from `timm`: `ResNeXt101W_64` / `EfficientNetV2T_GC`. - `2022.04.20`
 - [x] Fix YOLOX COCO evaluation. - `2022.03.28`
 - [x] Fix YOLOR COCO evaluation. - `2022.04.11`
 - [x] Port from timm: [mobilenetv3 / fbnetv3 / lcnet / tinynet](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/mobilenetv3.py). `LCNet150 / LCNet200 / LCNet250` from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas) - `2022.04.13`
