@@ -11,7 +11,8 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] `EfficientDetD0 + EfficientNetV2B0`.
 - [ ] `CMTTiny` fine-tune 224.
 - [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
-- [ ] Retrain `CoAtNet0` using `vv_dim = key_dim`, 160 and 224.
+- [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
+- [x] Port `ConvNeXtTiny` / `ConvNeXtSmall` + `224` / `384` + `imagenet21k` weights from [Github facebookresearch/ConvNeXt](https://github.com/facebookresearch/ConvNeXt). - `2022.04.22`
 ## 2022.04.20 under working
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [x] YOLOR training strategy.
