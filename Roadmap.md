@@ -107,6 +107,5 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github ylingfeng/DynamicMLP](https://github.com/ylingfeng/DynamicMLP).
 - [ ] [Github microsoft/DynamicHead](https://github.com/microsoft/DynamicHead).
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO).
-- [ ] [Github dingmyu/davit](https://github.com/dingmyu/davit).
 - [ ] [Github hustvl/TopFormer](https://github.com/hustvl/TopFormer).
 - [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
