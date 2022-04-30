@@ -9,7 +9,9 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] `YOLOXTiny` anchors test, `anchor_free` / `yolor` / `efficientdet`.
   - [ ] `EfficientDetD0` anchors test, `anchor_free` / `yolor` / `efficientdet`.
   - [ ] `EfficientDetD0 + EfficientNetV2B0`.
-- [ ] Token label training test.
+- [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_cropand_ressize` for `token_label` data.
+- [ ] Token label further improvement.
+- [ ] Distillation training.
 - [ ] `CMTTiny` fine-tune 224.
 - [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
 - [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
