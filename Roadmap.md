@@ -112,3 +112,5 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO).
 - [ ] [Github hustvl/TopFormer](https://github.com/hustvl/TopFormer).
 - [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
+- [ ] [Github SHI-Labs/Neighborhood-Attention-Transformer](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer).
+- [ ] [Github PaddleClas/mixformer](https://github.com/chensnathan/PaddleClas/blob/mixformer_develop/ppcls/arch/backbone/model_zoo/mixformer.py).
