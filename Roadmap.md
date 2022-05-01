@@ -9,7 +9,7 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] `YOLOXTiny` anchors test, `anchor_free` / `yolor` / `efficientdet`.
   - [ ] `EfficientDetD0` anchors test, `anchor_free` / `yolor` / `efficientdet`.
   - [ ] `EfficientDetD0 + EfficientNetV2B0`.
-- [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`** - `2022.04.30`
+- [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
 - [ ] Token label further improvement.
 - [ ] Distillation training.
 - [ ] `CMTTiny` fine-tune 224.
