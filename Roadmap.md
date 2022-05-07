@@ -11,8 +11,9 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] `EfficientDetD0 + EfficientNetV2B0`.
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
 - [ ] Token label further improvement.
+- [x] Distillation basic implementation. - `2022.05.05`
 - [ ] Distillation training.
-- [ ] `CMTTiny` fine-tune 224.
+- [x] `CMTTiny` fine-tune 224. - `2022.05.07`
 - [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
 - [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
 - [x] Port `ConvNeXtTiny` / `ConvNeXtSmall` + `224` / `384` + `imagenet21k` weights from [Github facebookresearch/ConvNeXt](https://github.com/facebookresearch/ConvNeXt). - `2022.04.22`
