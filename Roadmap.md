@@ -19,6 +19,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
 - [x] Port `ConvNeXtTiny` / `ConvNeXtSmall` + `224` / `384` + `imagenet21k` weights from [Github facebookresearch/ConvNeXt](https://github.com/facebookresearch/ConvNeXt). - `2022.04.22`
 - [x] Port [Keras DaViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/davit) from [Github dingmyu/davit](https://github.com/dingmyu/davit). - `2022.04.26`
+- [x] Port [Keras NAT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/nat) from [Github SHI-Labs/Neighborhood-Attention-Transformer](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer). - `2022.05.11`
 ## 2022.04.20 under working
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [x] YOLOR training strategy.
@@ -114,5 +115,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github IDEACVR/DINO](https://github.com/IDEACVR/DINO).
 - [ ] [Github hustvl/TopFormer](https://github.com/hustvl/TopFormer).
 - [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
-- [ ] [Github SHI-Labs/Neighborhood-Attention-Transformer](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer).
 - [ ] [Github PaddleClas/mixformer](https://github.com/chensnathan/PaddleClas/blob/mixformer_develop/ppcls/arch/backbone/model_zoo/mixformer.py).
