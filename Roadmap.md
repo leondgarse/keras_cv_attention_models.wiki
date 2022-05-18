@@ -15,7 +15,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] Distillation training.
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION](https://arxiv.org/pdf/1910.10699.pdf).
 - [x] `CMTTiny` fine-tune 224. - `2022.05.07`
-- [ ] `SwinTransformerV2Tiny_ns` training 160 -> 224.
+- [x] `SwinTransformerV2Tiny_ns` training 160 -> 224. - `2022.05.18`
 - [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
 - [x] Port `ConvNeXtTiny` / `ConvNeXtSmall` + `224` / `384` + `imagenet21k` weights from [Github facebookresearch/ConvNeXt](https://github.com/facebookresearch/ConvNeXt). - `2022.04.22`
 - [x] Port [Keras DaViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/davit) from [Github dingmyu/davit](https://github.com/dingmyu/davit). - `2022.04.26`
