@@ -121,3 +121,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github idstcv/ZenNAS](https://github.com/idstcv/ZenNAS).
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
+- [ ] [Vision GNN: An Image is Worth Graph of Nodes](https://arxiv.org/abs/2206.00272).
