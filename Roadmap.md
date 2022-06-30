@@ -21,6 +21,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras DaViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/davit) from [Github dingmyu/davit](https://github.com/dingmyu/davit). - `2022.04.26`
 - [x] Port [Keras NAT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/nat) from [Github SHI-Labs/Neighborhood-Attention-Transformer](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer). - `2022.05.11`
 - [x] Port [Keras SwinTransformerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/swin_transformer_v2) new weights from [Github microsoft/Swin-Transformer](https://github.com/microsoft/Swin-Transformer). - `2022.05.16`
+- [x] Port `CMTTiny_torch` / `CMTSmall_torch` / `CMTBig_torch` from [Github ggjy/CMT.pytorch]([Github ggjy/CMT.pytorch](https://github.com/ggjy/CMT.pytorch)). - `2022.06.30`
 ## 2022.04.20 under working
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [x] YOLOR training strategy.
@@ -122,3 +123,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
 - [ ] [Vision GNN: An Image is Worth Graph of Nodes](https://arxiv.org/abs/2206.00272).
+- [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models)
