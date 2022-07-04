@@ -123,4 +123,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
-- [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models)
+- [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
+- [ ] [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer).
+- [ ] [Github mmaaz60/EdgeNeXt](https://github.com/mmaaz60/EdgeNeXt).
