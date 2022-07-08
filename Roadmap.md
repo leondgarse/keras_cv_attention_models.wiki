@@ -126,3 +126,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
 - [ ] [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer).
 - [ ] [Github mmaaz60/EdgeNeXt](https://github.com/mmaaz60/EdgeNeXt).
+- [ ] [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7).
