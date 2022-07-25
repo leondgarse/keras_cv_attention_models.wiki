@@ -25,6 +25,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras EdgeNeXt](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/edgenext) from [Github mmaaz60/EdgeNeXt](https://github.com/mmaaz60/EdgeNeXt). - `2022.07.15`
 - [x] Port [Keras GCVit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/gcvit) from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2022.07.19`
 - [x] Port [Keras EfficientFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/efficientformer) from [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer). - `2022.07.23`
+- [x] Port [Keras MobileViT_V2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets](https://github.com/apple/ml-cvnets). - `2022.07.25`
 ## 2022.04.20 under working
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [x] YOLOR training strategy.
