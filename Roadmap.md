@@ -122,7 +122,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github hustvl/TopFormer](https://github.com/hustvl/TopFormer).
 - [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
 - [ ] [Github PaddleClas/mixformer](https://github.com/chensnathan/PaddleClas/blob/mixformer_develop/ppcls/arch/backbone/model_zoo/mixformer.py).
-- [ ] [Github lucidrains/vit-pytorch/max_vit](https://github.com/lucidrains/vit-pytorch/blob/main/vit_pytorch/max_vit.py).
 - [ ] [Github idstcv/ZenNAS](https://github.com/idstcv/ZenNAS).
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
