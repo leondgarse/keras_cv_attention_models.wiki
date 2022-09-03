@@ -129,4 +129,5 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
 - [ ] [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7).
-- [ ] [Next-ViT: Next Generation Vision Transformer for Efficient Deployment in Realistic Industrial Scenarios](https://arxiv.org/abs/2207.05501).
+- [ ] [Github google-research/maxvit](https://github.com/google-research/maxvit).
+- [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
