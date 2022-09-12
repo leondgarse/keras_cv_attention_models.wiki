@@ -1,6 +1,6 @@
 I would like to talk little about the package history here. Though a large bunch of components are ported from `timm` now, this repo is not created as a Keras version of `timm` in the first place. It's actually created even before I know `timm` package, by merging my previous `Keras_volo` / `Keras_botnet` repo, also Keras `halonet` / `cotnet` implementation, thus got the word `attention` in the package name. Though many models in this repo are not related with `attention` now, this name is remained.
 
-## Currently under working
+## Currently under working (Just run out of spare time...)
 - [ ] COCO training.
 - [ ] Distillation training.
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION].(https://arxiv.org/pdf/1910.10699.pdf).
