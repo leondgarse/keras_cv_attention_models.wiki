@@ -2,18 +2,12 @@ I would like to talk little about the package history here. Though a large bunch
 
 ## Currently under working
 - [ ] COCO training.
-  - [ ] `YOLOXTiny` basic testing data augment methods, color related, `randaug` / `autoaug` / `random_hsv` / `random_hsv + random_contrast`.
-  - [ ] `YOLOXTiny` basic testing data augment methods, positional related, `t` / `tx` / `rtsx` / `txr` / `txs`.
-  - [ ] `YOLOXTiny` optimizer test, `adamw` / `lamb` / `sgdw`.
-  - [ ] `YOLOXTiny` rescale_mode test, `tf` / `torch` / `raw01`.
-  - [ ] `YOLOXTiny` anchors test, `anchor_free` / `yolor` / `efficientdet`.
-  - [ ] `EfficientDetD0` anchors test, `anchor_free` / `yolor` / `efficientdet`.
-  - [ ] `EfficientDetD0 + EfficientNetV2B0`.
-- [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
-- [ ] Token label further improvement.
-- [x] Distillation basic implementation. - `2022.05.05`
 - [ ] Distillation training.
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION](https://arxiv.org/pdf/1910.10699.pdf).
+## 2022.09.12 under working
+- [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
+- [ ] ~Token label further improvement~.
+- [x] Distillation basic implementation. - `2022.05.05`
 - [x] `CMTTiny` fine-tune 224. - `2022.05.07`
 - [x] `SwinTransformerV2Tiny_ns` training 160 -> 224. - `2022.05.18`
 - [x] Retrain `CoAtNet0` using `vv_dim = key_dim`. `160` accuracy `80.50 -> 80.48`, `224` accuracy `82.23 -> 82.21`, just acceptable. - `2022.04.24`
@@ -26,6 +20,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras GCVit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/gcvit) from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2022.07.19`
 - [x] Port [Keras EfficientFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/efficientformer) from [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer). - `2022.07.23`
 - [x] Port [Keras MobileViT_V2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/mobilevit) from [Github apple/ml-cvnets](https://github.com/apple/ml-cvnets). - `2022.07.25`
+- [x] Port [Keras HorNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/hornet) from [Github raoyongming/hornet](https://github.com/raoyongming/hornet). - `2022.09.12`
 ## 2022.04.20 under working
 - [x] **Modified using `anchors_mode` in `[anchor_free, yolor, efficientdet]` instead of all previous `use_anchor_free_mode` and `use_yolor_anchors_mode` in `training` / `evaluating` / `model structure`**. - `2022.04.15`
 - [x] YOLOR training strategy.
