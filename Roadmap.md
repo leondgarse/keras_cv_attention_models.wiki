@@ -4,6 +4,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] COCO training.
 - [ ] Distillation training.
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION](https://arxiv.org/pdf/1910.10699.pdf).
+- [] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models)
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
 - [ ] ~Token label further improvement~.
