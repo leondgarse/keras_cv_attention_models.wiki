@@ -4,6 +4,8 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] COCO training.
 - [ ] Distillation training.
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION].(https://arxiv.org/pdf/1910.10699.pdf).
+- [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
+- [x] `CoAtNet0 224` training `300` epoches `82.21` -> `82.79`. - `2022.11.12`
 - [ ] Port `MaxVit` / `CoatNet` / `BEITV2` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
