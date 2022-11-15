@@ -129,3 +129,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7).
 - [ ] [Github google-research/maxvit](https://github.com/google-research/maxvit).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
+- [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
