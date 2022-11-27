@@ -130,3 +130,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github google-research/maxvit](https://github.com/google-research/maxvit).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
+- [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
