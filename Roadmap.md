@@ -6,6 +6,8 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION].(https://arxiv.org/pdf/1910.10699.pdf).
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
 - [x] `CoAtNet0 224` training `300` epoches `82.21` -> `82.79`. - `2022.11.12`
+- [x] Port [Keras GhostNetV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/ghostnetv2) from [Gitee mindspore/models/ghostnetv2](https://gitee.com/mindspore/models/tree/master/research/cv/ghostnetv2). - `2022.11.18`
+- [x] Port [Keras YOLOV7](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/yolov7) from [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7). - `2022.12.01`
 - [ ] Port `MaxVit` / `CoatNet` / `BEITV2` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
@@ -130,3 +132,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
+- [ ] [Github snap-research/EfficientFormerV2](https://github.com/snap-research/EfficientFormer).
