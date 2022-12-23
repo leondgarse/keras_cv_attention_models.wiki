@@ -133,3 +133,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
 - [ ] [Github snap-research/EfficientFormerV2](https://github.com/snap-research/EfficientFormer).
+- [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
