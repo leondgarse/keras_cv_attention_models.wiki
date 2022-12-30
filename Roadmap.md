@@ -134,3 +134,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github snap-research/EfficientFormerV2](https://github.com/snap-research/EfficientFormer).
 - [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
+- [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
