@@ -15,8 +15,8 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
 - [ ] [Github baaivision/EVA](https://github.com/baaivision/EVA).
 - [ ] [Github microsoft/beit2](https://github.com/microsoft/unilm/tree/master/beit2).
-- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 - [ ] GhostNet / MobileNetV3 / LCNetV2 from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k).
+- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
 - [ ] ~Token label further improvement~.
