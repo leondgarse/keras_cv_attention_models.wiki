@@ -8,7 +8,9 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] `CoAtNet0 224` training `300` epoches `82.21` -> `82.79`. - `2022.11.12`
 - [x] Port [Keras GhostNetV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/ghostnetv2) from [Gitee mindspore/models/ghostnetv2](https://gitee.com/mindspore/models/tree/master/research/cv/ghostnetv2). - `2022.11.18`
 - [x] Port [Keras YOLOV7](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/yolov7) from [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7). - `2022.12.01`
-- [ ] Port `MaxVit` / `CoatNet` / `BEITV2` from [timm](https://github.com/rwightman/pytorch-image-models).
+- [x] Port [Keras ConvNeXtV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/convnext) from [Github facebookresearch/ConvNeXt-V2](https://github.com/facebookresearch/ConvNeXt-V2). - `2023.01.08`
+- [x] Port [Keras EfficientFormerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/efficientformer) from [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer). - `2023.01.09`
+- [ ] Port `CoatNet` / `BEITV2` from [timm](https://github.com/rwightman/pytorch-image-models).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
