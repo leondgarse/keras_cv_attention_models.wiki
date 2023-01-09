@@ -133,7 +133,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
-- [ ] [Github snap-research/EfficientFormerV2](https://github.com/snap-research/EfficientFormer).
 - [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
+- [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
