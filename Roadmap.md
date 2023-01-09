@@ -15,7 +15,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
-- [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
 - [ ] [Github baaivision/EVA](https://github.com/baaivision/EVA).
 - [ ] [Github microsoft/beit2](https://github.com/microsoft/unilm/tree/master/beit2).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
@@ -138,3 +137,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
+- [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
