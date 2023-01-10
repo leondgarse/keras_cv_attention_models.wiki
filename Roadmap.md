@@ -15,6 +15,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
 - [ ] [Github baaivision/EVA](https://github.com/baaivision/EVA).
 - [ ] [Github microsoft/beit2](https://github.com/microsoft/unilm/tree/master/beit2).
+- [ ] [Github google-research/flexivit](https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/flexivit/README.md).
 - [ ] GhostNet / MobileNetV3 / LCNetV2 from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
@@ -139,4 +140,3 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
-- [ ] [Github google-research/flexivit](https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/flexivit/README.md).
