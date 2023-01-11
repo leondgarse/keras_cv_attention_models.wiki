@@ -10,12 +10,12 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras YOLOV7](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/yolov7) from [Github WongKinYiu/yolov7](https://github.com/WongKinYiu/yolov7). - `2022.12.01`
 - [x] Port [Keras ConvNeXtV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/convnext) from [Github facebookresearch/ConvNeXt-V2](https://github.com/facebookresearch/ConvNeXt-V2). - `2023.01.08`
 - [x] Port [Keras EfficientFormerV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/efficientformer) from [Github snap-research/efficientformer](https://github.com/snap-research/efficientformer). - `2023.01.09`
-- [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
-- [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
-- [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
 - [x] Port [Keras EVA](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.01.11`
 - [x] Port [Keras BEiTV2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [Github microsoft/beit2](https://github.com/microsoft/unilm/tree/master/beit2). - `2023.01.11`
 - [x] Port [Keras FlexiViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [Github google-research/flexivit](https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/flexivit/README.md). - `2023.01.11`
+- [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
+- [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
+- [ ] [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification).
 - [ ] GhostNet / MobileNetV3 / LCNetV2 from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
