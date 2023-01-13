@@ -15,6 +15,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras FlexiViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [Github google-research/flexivit](https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/flexivit/README.md). - `2023.01.11`
 - [x] Support `FlexiViT` changing `patch_size`. - `2023.01.12`
 - [x] Port [Keras PVT_V2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/pvt) from [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification). - `2023.01.12`
+- [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
 - [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
 - [ ] GhostNet / MobileNetV3 / LCNetV2 from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k).
@@ -134,7 +135,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github PaddleClas/mixformer](https://github.com/chensnathan/PaddleClas/blob/mixformer_develop/ppcls/arch/backbone/model_zoo/mixformer.py).
 - [ ] [Github idstcv/ZenNAS](https://github.com/idstcv/ZenNAS).
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
-- [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
