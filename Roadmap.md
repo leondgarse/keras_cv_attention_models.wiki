@@ -15,10 +15,11 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras FlexiViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [Github google-research/flexivit](https://github.com/google-research/big_vision/blob/main/big_vision/configs/proj/flexivit/README.md). - `2023.01.11`
 - [x] Support `FlexiViT` changing `patch_size`. - `2023.01.12`
 - [x] Port [Keras PVT_V2](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/pvt) from [Github whai362/PVT](https://github.com/whai362/PVT/tree/v2/classification). - `2023.01.12`
-- [ ] [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer).
+- [x] Add `PVT_V2B2_linear`. - `2023.01.15`
+- [x] Port [Keras IFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/iformer) from [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer). - `2023.01.15`
+- [x] Port `GhostNet_050` / `GhostNet_130` and `LCNet_050` / `LCNet_100` / `LCNet_130` ssld weights from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k). - `2023.01.15`
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
 - [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
-- [ ] GhostNet / MobileNetV3 / LCNetV2 from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
