@@ -18,8 +18,8 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Add `PVT_V2B2_linear`. - `2023.01.15`
 - [x] Port [Keras IFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/iformer) from [Github sail-sg/iFormer](https://github.com/sail-sg/iFormer). - `2023.01.15`
 - [x] Port `GhostNet_050` / `GhostNet_130` and `LCNet_050` / `LCNet_100` / `LCNet_130` ssld weights from [Github PaddlePaddle/PaddleClas](https://github.com/PaddlePaddle/PaddleClas/tree/release/2.5/docs/zh_CN/models/ImageNet1k). - `2023.01.15`
+- [ ] Port [Keras GPViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/gpvit) from [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT). - `2023.01.15`
 - [ ] [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer).
-- [ ] [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
