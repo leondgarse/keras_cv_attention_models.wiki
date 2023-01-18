@@ -24,6 +24,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Keras GPViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/gpvit) from [Github ChenhongyiYang/GPViT](https://github.com/ChenhongyiYang/GPViT). - `2023.01.15`
 - [x] Port [Keras CAFormer and ConvFormer](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/caformer) from [Github sail-sg/metaformer](https://github.com/sail-sg/metaformer). - `2023.01.18`
 - [x] Port [Keras TinyViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/tinyvit) from [Github microsoft/TinyViT](https://github.com/microsoft/Cream/tree/main/TinyViT). - `2023.01.18`
+- [x] Port [Keras MogaNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/moganet) from [Github Westlake-AI/MogaNet](https://github.com/Westlake-AI/MogaNet). - `2023.01.18`
 ## 2022.09.12 under working
 - [x] Token label basic training test. Including related `random_flip_left_right` / `cutmix` / `mixup` / `random_crop_and_resize` for `token_label` data. **This is a large change in `data.py`**. - `2022.04.30`
 - [ ] ~Token label further improvement~.
