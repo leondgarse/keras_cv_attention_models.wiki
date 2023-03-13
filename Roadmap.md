@@ -146,3 +146,4 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
+- [ ] [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet)
