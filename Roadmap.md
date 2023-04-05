@@ -3,8 +3,11 @@ I would like to talk little about the package history here. Though a large bunch
 ## Currently under working (Just run out of spare time...)
 - [ ] COCO training.
 - [ ] Distillation training.
-- [ ] [Meta Knowledge Distillation](https://arxiv.org/abs/2202.07940) and [CONTRASTIVE REPRESENTATION DISTILLATION].(https://arxiv.org/pdf/1910.10699.pdf).
+- [x] Port [Keras FasterNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/fasternet) from [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet). - `2023.03.23`
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
+- [ ] [Github sail-sg/inceptionnext](https://github.com/sail-sg/inceptionnext)
+- [ ] Eva02 and convnext_xxlarge from timm.
+- [ ] COCO training using PyTorch.
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
