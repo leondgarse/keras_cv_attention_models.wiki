@@ -11,6 +11,7 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] Model training using PyTorch.
   - [ ] Model training using TF.
 - [ ] Eva02 and convnext_xxlarge from timm.
+- [ ] [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
