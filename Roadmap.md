@@ -7,11 +7,13 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet). - `2023.03.23`
 - [x] Port [Github sail-sg/inceptionnext](https://github.com/sail-sg/inceptionnext). - `2023.04.05`
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
-  - [x] Port COCO and Imagenet models for prediction.
-  - [ ] Model training using PyTorch.
+  - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
+  - [x] Model training using PyTorch and ultralytics dataset and validator. - `2023.04.27`
+  - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
-- [ ] Eva02 and convnext_xxlarge from timm.
-- [ ] [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main).
+- [x] Port convnext_xxlarge from timm. - `2023.04.15`
+- [x] Port [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
+- [x] Port Eva02 from timm. - `2023.04.28`
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
