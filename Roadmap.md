@@ -14,6 +14,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port convnext_xxlarge from timm. - `2023.04.15`
 - [x] Port [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
 - [x] Port Eva02 from timm. - `2023.04.28`
+- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
@@ -148,7 +149,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] [Github dqshuai/metaformer](https://github.com/dqshuai/metaformer).
 - [ ] [Github PaddleClas/mixformer](https://github.com/chensnathan/PaddleClas/blob/mixformer_develop/ppcls/arch/backbone/model_zoo/mixformer.py).
 - [ ] [Github idstcv/ZenNAS](https://github.com/idstcv/ZenNAS).
-- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
