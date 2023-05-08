@@ -14,6 +14,9 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port convnext_xxlarge from timm. - `2023.04.15`
 - [x] Port [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
 - [x] Port Eva02 from timm and [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.04.28`
+- [ ] Basic CLIP training.
+- [ ] `grid_sample` implementation.
+- [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
