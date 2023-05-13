@@ -20,7 +20,6 @@ I would like to talk little about the package history here. Though a large bunch
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
-
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
