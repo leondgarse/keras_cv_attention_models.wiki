@@ -12,7 +12,7 @@ I would like to talk little about the package history here. Though a large bunch
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
 - [x] Port convnext_xxlarge from timm. - `2023.04.15`
-- [x] Port [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
+- [x] Port DINOv2 from [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
 - [x] Port Eva02 from timm and [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.04.28`
 - [x] Port DiNAT from [Github SHI-Labs/Neighborhood-Attention-Transformer/DiNAT](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer/blob/main/DiNAT.md). - `2023.05.10`
 - [x] Port YOLO-NAS from [Github Deci-AI/super-gradients](https://github.com/Deci-AI/super-gradients). - `2023.05.13`
