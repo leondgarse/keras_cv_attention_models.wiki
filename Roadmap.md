@@ -16,6 +16,7 @@ I would like to talk little about the package history here. Though a large bunch
 - [x] Port Eva02 from timm and [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.04.28`
 - [x] Port DiNAT from [Github SHI-Labs/Neighborhood-Attention-Transformer/DiNAT](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer/blob/main/DiNAT.md). - `2023.05.10`
 - [x] Port YOLO-NAS from [Github Deci-AI/super-gradients](https://github.com/Deci-AI/super-gradients). - `2023.05.13`
+- [ ] [Github microsoft/Cream/EfficientViT ](https://github.com/microsoft/Cream/tree/main/EfficientViT)
 - [ ] Basic CLIP training.
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
