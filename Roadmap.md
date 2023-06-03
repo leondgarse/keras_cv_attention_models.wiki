@@ -14,7 +14,11 @@
 - [x] Port Eva02 from timm and [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.04.28`
 - [x] Port DiNAT from [Github SHI-Labs/Neighborhood-Attention-Transformer/DiNAT](https://github.com/SHI-Labs/Neighborhood-Attention-Transformer/blob/main/DiNAT.md). - `2023.05.10`
 - [x] Port YOLO-NAS from [Github Deci-AI/super-gradients](https://github.com/Deci-AI/super-gradients). - `2023.05.13`
-- [x] Port EfficientViT from [Github microsoft/Cream/EfficientViT](https://github.com/microsoft/Cream/tree/main/EfficientViT). - `2023.05.24`
+- [x] Port EfficientViT_M from [Github microsoft/Cream/EfficientViT](https://github.com/microsoft/Cream/tree/main/EfficientViT). - `2023.05.24`
+- [x] Port VanillaNet from [Github huawei-noah/VanillaNet](https://github.com/huawei-noah/VanillaNet). - `2023.05.26`
+- [x] Port EfficientViT_B from [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.05.30`
+- [x] Port GPT2 for further usage. - `2023.06.03`
+- [x] Update T4 inference qps for most models. - `2023.06.03`
 - [ ] Basic CLIP training.
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
