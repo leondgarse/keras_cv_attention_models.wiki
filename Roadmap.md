@@ -19,6 +19,7 @@
 - [x] Port EfficientViT_B from [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.05.30`
 - [x] Port GPT2 for further usage. - `2023.06.03`
 - [x] Update T4 inference qps for most models. - `2023.06.03`
+- [ ] Port [Github facebookresearch/hiera](https://github.com/facebookresearch/hiera).
 - [ ] Basic CLIP training.
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
