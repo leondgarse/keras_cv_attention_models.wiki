@@ -1,14 +1,21 @@
 ## Currently under working (Just run out of spare time...)
-- [ ] COCO training.
-- [ ] COCO training using PyTorch.
 - [ ] Distillation training.
-- [x] Port [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet). - `2023.03.23`
-- [x] Port [Github sail-sg/inceptionnext](https://github.com/sail-sg/inceptionnext). - `2023.04.05`
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
-  - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
-  - [x] Model training using PyTorch and ultralytics dataset and validator. - `2023.04.27`
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
+- [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
+- [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
+- [ ] Basic CLIP training.
+- [ ] `grid_sample` implementation.
+- [ ] `deformable_conv` implementation.
+- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
+- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+## 2023.07.25 under working
+- [x] COCO training using PyTorch.
+  - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
+  - [x] Model training using PyTorch and ultralytics dataset and validator. - `2023.04.27`
+- [x] Port [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet). - `2023.03.23`
+- [x] Port [Github sail-sg/inceptionnext](https://github.com/sail-sg/inceptionnext). - `2023.04.05`
 - [x] Port convnext_xxlarge from timm. - `2023.04.15`
 - [x] Port DINOv2 from [Github facebookresearch/dinov2](https://github.com/facebookresearch/dinov2/tree/main). - `2023.04.26`
 - [x] Port Eva02 from timm and [Github baaivision/EVA](https://github.com/baaivision/EVA). - `2023.04.28`
@@ -20,13 +27,7 @@
 - [x] Port GPT2 for further usage. - `2023.06.03`
 - [x] Update T4 inference qps for most models. - `2023.06.03`
 - [x] Port Hiera from [Github facebookresearch/hiera](https://github.com/facebookresearch/hiera). - `2023.06.11`
-- [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
-- [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
-- [ ] Basic CLIP training.
-- [ ] `grid_sample` implementation.
-- [ ] `deformable_conv` implementation.
-- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
-- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+- [x] Port FasterViT from [Github NVlabs/FasterViT](https://github.com/NVlabs/FasterViT). - `2023.06.19`
 ## 2023.01.18 under working
 - [x] Port [Keras MaxViT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/maxvit) from [Github google-research/maxvit](https://github.com/google-research/maxvit). - `2022.10.20`
 - [x] `CoAtNet0 224` training `300` epoches `82.21` -> `82.79`. - `2022.11.12`
