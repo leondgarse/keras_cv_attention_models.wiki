@@ -20,6 +20,7 @@
 - [x] Port GPT2 for further usage. - `2023.06.03`
 - [x] Update T4 inference qps for most models. - `2023.06.03`
 - [x] Port Hiera from [Github facebookresearch/hiera](https://github.com/facebookresearch/hiera). - `2023.06.11`
+- [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
 - [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
 - [ ] Basic CLIP training.
 - [ ] `grid_sample` implementation.
