@@ -3,11 +3,15 @@
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
+- [ ] CLIP training using PyTorch and Tensorflow.
+  - [x] Basic CLIP training. - `2023.07.25`
+  - [x] PyTorch training script. - `2023.07.28`
+  - [ ] Match Tensorflow training results with PyTroch one.
+  - [ ] Training scipt reformate.
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
 - [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
 - [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
-- [ ] Basic CLIP training.
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
