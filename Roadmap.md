@@ -3,6 +3,8 @@
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
+- [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
+- [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
 - [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
 - [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
 - [ ] Basic CLIP training.
