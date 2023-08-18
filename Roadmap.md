@@ -15,6 +15,8 @@
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
+- [ ] [Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)
+- [ ] [Github apple/ml-fastvit](https://github.com/apple/ml-fastvit) [2303.14189](https://arxiv.org/abs/2303.14189).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.07.25 under working
 - [x] COCO training using PyTorch.
@@ -173,4 +175,3 @@
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
-- [ ] [FastViT](https://arxiv.org/abs/2303.14189).
