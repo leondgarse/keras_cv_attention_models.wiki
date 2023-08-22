@@ -8,15 +8,17 @@
   - [x] PyTorch training script. - `2023.07.28`
   - [ ] Match Tensorflow training results with PyTroch one.
   - [ ] Training scipt reformate.
+- [ ] Text train scipt for both TF and PyTorch.
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
-- [ ] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
+- [x] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.08.02`
+- [x] Port LLaMA2 tiny-story weights from [Github karpathy/llama2.c](https://github.com/karpathy/llama2.c). - `2023.08.05`
+- [x] Port FastViT from [Github apple/ml-fastvit](https://github.com/apple/ml-fastvit). - `2023.08.22`
 - [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)
-- [ ] [Github apple/ml-fastvit](https://github.com/apple/ml-fastvit) [2303.14189](https://arxiv.org/abs/2303.14189).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.07.25 under working
 - [x] COCO training using PyTorch.
