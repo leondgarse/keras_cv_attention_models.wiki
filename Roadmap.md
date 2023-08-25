@@ -8,6 +8,9 @@
   - [x] PyTorch training script. - `2023.07.28`
   - [ ] Match Tensorflow training results with PyTroch one.
   - [ ] Training scipt reformate.
+- [ ] Basic text training for both TF and Torch.
+  - [ ] Basic text training for both Torch.
+  - [ ] Basic text training for both TF.
 - [ ] Text train scipt for both TF and PyTorch.
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
