@@ -6,12 +6,13 @@
 - [ ] CLIP training using PyTorch and Tensorflow.
   - [x] Basic CLIP training. - `2023.07.25`
   - [x] PyTorch training script. - `2023.07.28`
-  - [ ] Match Tensorflow training results with PyTroch one.
-  - [ ] Training scipt reformate.
+  - [x] Match Tensorflow training results with PyTroch one. - `2023.09.09`
+  - [x] Training scipt reformate. - `2023.09.09`
+  - [ ] Attention output header for text model.
 - [ ] Basic text training for both TF and Torch.
-  - [ ] Basic text training for both Torch.
-  - [ ] Basic text training for both TF.
-- [ ] Text train scipt for both TF and PyTorch.
+  - [x] Basic text training for both Torch. - `2023.09.09`
+  - [x] Basic text training for both TF. - `2023.09.09`
+  - [ ] Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py)
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
 - [x] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.08.02`
