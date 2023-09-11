@@ -12,7 +12,7 @@
 - [ ] Basic text training for both TF and Torch.
   - [x] Basic text training for both Torch. - `2023.09.09`
   - [x] Basic text training for both TF. - `2023.09.09`
-  - [ ] Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py)
+  - [ ] Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
 - [x] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.08.02`
@@ -181,3 +181,4 @@
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
+- [ ] [2309.01439 Large Separable Kernel Attention: Rethinking the Large Kernel Attention Design in CNN](https://arxiv.org/abs/2309.01439).
