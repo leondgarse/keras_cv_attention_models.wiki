@@ -18,11 +18,16 @@
 - [x] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.08.02`
 - [x] Port LLaMA2 tiny-story weights from [Github karpathy/llama2.c](https://github.com/karpathy/llama2.c). - `2023.08.05`
 - [x] Port FastViT from [Github apple/ml-fastvit](https://github.com/apple/ml-fastvit). - `2023.08.22`
+- [x] Port efficientvit_b L models. - `2023.09.24`
+- [x] Port Stable Diffusion v1.5 model. - `2023.09.27`
+- [x] Update for DDPM training results for both TF and Torch - `2023.11.16`
 - [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
 - [ ] `grid_sample` implementation.
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)
+- [ ] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit).
+- [ ] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.07.25 under working
 - [x] COCO training using PyTorch.
