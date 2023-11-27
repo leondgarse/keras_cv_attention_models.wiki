@@ -189,3 +189,5 @@
 - [ ] [2309.01439 Large Separable Kernel Attention: Rethinking the Large Kernel Attention Design in CNN](https://arxiv.org/abs/2309.01439).
 - [ ] [2307.06304 Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution](https://arxiv.org/abs/2307.06304).
 - [ ] [2309.11523 RMT: Retentive Networks Meet Vision Transformers](https://arxiv.org/abs/2309.11523).
+- [ ] [Github badripatro/svt](https://github.com/badripatro/svt).
+- [ ] [Github tany0699/FMViT](https://github.com/tany0699/FMViT).
