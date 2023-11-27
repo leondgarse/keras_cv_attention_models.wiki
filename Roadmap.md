@@ -1,18 +1,22 @@
 ## Currently under working (Just run out of spare time...)
-- [ ] Distillation training.
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
-- [ ] CLIP training using PyTorch and Tensorflow.
+- [ ] Basic imagenet recognition training for PyTorch backend using `train_script.py`.
+- [ ] Other CLIP attention output headers for text model, both PyTorch and Tensorflow.
+- [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
+- [ ] Segment-all-model implementation.
+- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+## 2023.11.25 under working
+- [ ] ~Distillation training~.
+- [x] CLIP training using PyTorch and Tensorflow.
   - [x] Basic CLIP training. - `2023.07.25`
   - [x] PyTorch training script. - `2023.07.28`
   - [x] Match Tensorflow training results with PyTroch one. - `2023.09.09`
   - [x] Training scipt reformate. - `2023.09.09`
-  - [ ] Attention output header for text model.
-- [ ] Basic text training for both TF and Torch.
+- [x] Basic text training for both TF and Torch.
   - [x] Basic text training for both Torch. - `2023.09.09`
   - [x] Basic text training for both TF. - `2023.09.09`
-  - [ ] Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
 - [x] Port MetaTransformer from [Github invictus717/MetaTransformer](https://github.com/invictus717/MetaTransformer). - `2023.07.28`
 - [x] Port EfficientNetEdgeTPU from [Github tensorflow/tpu/edgetpu](https://github.com/tensorflow/tpu/tree/master/models/official/efficientnet/edgetpu). - `2023.07.29`
 - [x] Port RepViT from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.08.02`
@@ -23,12 +27,10 @@
 - [x] Update for DDPM training results for both TF and Torch - `2023.11.16`
 - [x] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2023.11.23`
 - [x] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.11.23`
-- [ ] [Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer).
-- [ ] `grid_sample` implementation.
-- [ ] `deformable_conv` implementation.
-- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
-- [ ] [Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)
-- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+- [ ] ~[Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer)~.
+- [ ] ~`grid_sample` and `deformable_conv` implementation~.
+- [ ] ~[Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py)~.
+- [ ] ~[Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)~.
 ## 2023.07.25 under working
 - [x] COCO training using PyTorch.
   - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
