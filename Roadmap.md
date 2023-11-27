@@ -26,8 +26,8 @@
 - [ ] `deformable_conv` implementation.
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)
-- [ ] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit).
-- [ ] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT).
+- [x] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2023.11.23`
+- [x] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.11.23`
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.07.25 under working
 - [x] COCO training using PyTorch.
