@@ -6,6 +6,9 @@
 - [ ] Other CLIP attention output headers for text model, both PyTorch and Tensorflow.
 - [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
 - [ ] Segment-all-model implementation.
+  - [ ] [Github ChaoningZhang/MobileSAM](https://github.com/ChaoningZhang/MobileSAM).
+  - [ ] [Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM).
+  - [ ] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit).
 - [ ] [Github  AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.11.25 under working
