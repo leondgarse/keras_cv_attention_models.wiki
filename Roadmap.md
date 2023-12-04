@@ -197,3 +197,4 @@
 - [ ] [2309.11523 RMT: Retentive Networks Meet Vision Transformers](https://arxiv.org/abs/2309.11523).
 - [ ] [Github badripatro/svt](https://github.com/badripatro/svt).
 - [ ] [Github tany0699/FMViT](https://github.com/tany0699/FMViT).
+- [ ] [2311.17132 TransNeXt: Robust Foveal Visual Perception for Vision Transformers](https://arxiv.org/abs/2311.17132).
