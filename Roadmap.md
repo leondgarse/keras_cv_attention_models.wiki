@@ -192,9 +192,9 @@
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
-- [ ] [2309.01439 Large Separable Kernel Attention: Rethinking the Large Kernel Attention Design in CNN](https://arxiv.org/abs/2309.01439).
-- [ ] [2307.06304 Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution](https://arxiv.org/abs/2307.06304).
-- [ ] [Github  qhfan/RMT](https://github.com/qhfan/RMT).
+- [ ] [Github stevenlauhkhk/large-separable-kernel-attention](https://github.com/stevenlauhkhk/large-separable-kernel-attention)
+- [ ] [Github qhfan/RMT](https://github.com/qhfan/RMT).
 - [ ] [Github badripatro/svt](https://github.com/badripatro/svt).
 - [ ] [Github tany0699/FMViT](https://github.com/tany0699/FMViT).
+- [ ] [2307.06304 Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution](https://arxiv.org/abs/2307.06304).
 - [ ] [2311.17132 TransNeXt: Robust Foveal Visual Perception for Vision Transformers](https://arxiv.org/abs/2311.17132).
