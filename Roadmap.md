@@ -10,6 +10,7 @@
   - [ ] ~[Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM)~.
   - [x] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.12.02`
   - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
+  - [ ] AutoMaskGenerator.
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
 - [ ] [Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
