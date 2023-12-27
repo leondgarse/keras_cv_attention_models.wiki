@@ -5,11 +5,13 @@
 - [ ] Basic imagenet recognition training for PyTorch backend using `train_script.py`.
 - [ ] Other CLIP attention output headers for text model, both PyTorch and Tensorflow.
 - [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
-- [ ] Segment-all-model implementation.
-  - [ ] [Github ChaoningZhang/MobileSAM](https://github.com/ChaoningZhang/MobileSAM).
-  - [ ] [Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM).
-  - [ ] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit).
-- [ ] [Github  AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
+- [ ] Segment-all-model basic implementation.
+  - [x] [Github ChaoningZhang/MobileSAM](https://github.com/ChaoningZhang/MobileSAM). - `2023.11.28`
+  - [ ] ~[Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM)~.
+  - [x] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.12.02`
+  - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
+- [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
+- [ ] [Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.11.25 under working
 - [ ] ~Distillation training~.
@@ -196,5 +198,5 @@
 - [ ] [Github qhfan/RMT](https://github.com/qhfan/RMT).
 - [ ] [Github badripatro/svt](https://github.com/badripatro/svt).
 - [ ] [Github tany0699/FMViT](https://github.com/tany0699/FMViT).
+- [ ] [Github DaiShiResearch/TransNeXt](https://github.com/DaiShiResearch/TransNeXt).
 - [ ] [2307.06304 Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution](https://arxiv.org/abs/2307.06304).
-- [ ] [2311.17132 TransNeXt: Robust Foveal Visual Perception for Vision Transformers](https://arxiv.org/abs/2311.17132).
