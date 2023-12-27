@@ -140,14 +140,7 @@
 - [x] [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) training, CoAtNet0 224.
 - [x] Imagenet training readme document.
 - [x] Trying COCO training...
-## 2021.12.28 under working
-- [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
-- [x] CoATNet0 A3 with `drop_connect_rate=0.2` and `0.05`.
-- [x] `reload_model_weights_with_mismatch` for `HaloNet`.
-- [x] Progressive training test on cifar10.
-- [x] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
-- [x] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 33`.
-## 2021.12.06 under working
+## 2021.12.20 under working
 - [x] Port recent [timm](https://github.com/rwightman/pytorch-image-models) halonets and botnets.
   - [x] eca_halonext26ts
   - [x] sebotnet33ts_256
@@ -162,7 +155,14 @@
 - [x] Upload [Keras CoAtNet0](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) `160` `A3` result.
 - [x] Better support for `TFLite`. Add `model_surgery` functions for `TFLite` conversion, including `gelu` / `extract_pathes` / `group Conv2D`.
 - [ ] ~[Keras CMT](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/cmt) training~.
-## 2021.10.25 under working
+- [x] Some compare on [Keras CoAtNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/coatnet) architecture.
+- [x] CoATNet0 A3 with `drop_connect_rate=0.2` and `0.05`.
+- [x] `reload_model_weights_with_mismatch` for `HaloNet`.
+- [x] Progressive training test on cifar10.
+- [x] Progressive training test on imagenet, input `[96, 128, 160]`, A3.
+- [x] Learning rate cosine decay with restart training test on imagenet, `--lr_decay_steps 33`.
+## 2021.10.20 under working
+- [x] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
 - [x] Port [beit](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/beit) from [microsoft/beit](https://github.com/microsoft/unilm/tree/master/beit).
 - [x] Port [RegNetZ](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/resnet_family#regnetz) from [timm](https://github.com/rwightman/pytorch-image-models).
 - [x] Update `HaloNet` / `BotNet` / `CotNet` / `ResNest` using `AotNet`, like `timm` using `byobnet` / `byoanet`.
@@ -171,8 +171,6 @@
 - [x] Reproduce [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) `A3` result.
 - [ ] ~Port model from [ResNet Strikes Back](https://arxiv.org/abs/2110.00476) released in [timm releases/tag/v0.1-rsb-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-rsb-weights) and others~.
 - [x] Port `RegNet` from [timm/models/regnet.py](https://github.com/rwightman/pytorch-image-models/blob/master/timm/models/regnet.py).
-## 2021.10.09 under working
-- [x] [Keras HaloNet](https://github.com/leondgarse/keras_cv_attention_models/tree/main/keras_cv_attention_models/halonet) `HaloNet50` weights reload from [timm releases/tag/v0.1-attn-weights](https://github.com/rwightman/pytorch-image-models/releases/tag/v0.1-attn-weights).
 ## Other PyTorch models
 - [ ] [Github microsoft/CvT](https://github.com/microsoft/CvT).
 - [ ] [Github microsoft/CSWin-Transformer](https://github.com/microsoft/CSWin-Transformer).
