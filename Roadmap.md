@@ -39,7 +39,7 @@
 - [ ] ~[Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py)~.
 - [ ] ~[Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)~.
 ## 2023.07.25 under working
-- [x] COCO training using PyTorch.
+- [x] YOLOV8 COCO training using PyTorch.
   - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
   - [x] Model training using PyTorch and ultralytics dataset and validator. - `2023.04.27`
 - [x] Port [Github JierunChen/FasterNet](https://github.com/JierunChen/FasterNet). - `2023.03.23`
