@@ -199,3 +199,4 @@
 - [ ] [Github tany0699/FMViT](https://github.com/tany0699/FMViT).
 - [ ] [Github DaiShiResearch/TransNeXt](https://github.com/DaiShiResearch/TransNeXt).
 - [ ] [2307.06304 Patch n' Pack: NaViT, a Vision Transformer for any Aspect Ratio and Resolution](https://arxiv.org/abs/2307.06304).
+- [ ] [2401.03540 SeTformer is What You Need for Vision and Language](https://arxiv.org/abs/2401.03540)
