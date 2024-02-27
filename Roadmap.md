@@ -13,6 +13,8 @@
   - [ ] AutoMaskGenerator.
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
 - [ ] [Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
+- [ ] [Github wongkinyiu/yolov9](https://github.com/wongkinyiu/yolov9).
+- [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2023.11.25 under working
 - [ ] ~Distillation training~.
