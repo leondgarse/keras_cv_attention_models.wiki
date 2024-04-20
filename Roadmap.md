@@ -5,17 +5,23 @@
 - [ ] Basic imagenet recognition training for PyTorch backend using `train_script.py`.
 - [ ] Other CLIP attention output headers for text model, both PyTorch and Tensorflow.
 - [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
-- [ ] Segment-all-model basic implementation.
+- [ ] Segment-all-model AutoMaskGenerator.
+- [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
+- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+## 2024.04.20 under working
+- [x] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
+  - [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py). - `2024.02.28`
+- [x] Segment-all-model basic implementation.
   - [x] [Github ChaoningZhang/MobileSAM](https://github.com/ChaoningZhang/MobileSAM). - `2023.11.28`
   - [ ] ~[Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM)~.
   - [x] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.12.02`
   - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
-  - [ ] AutoMaskGenerator.
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
-- [ ] [Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer).
-- [ ] [Github wongkinyiu/yolov9](https://github.com/wongkinyiu/yolov9).
-- [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
-- [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
+- [x] Port `CSPNeXt` from [Github open-mmlab/mmdetection/rtmdet](https://github.com/open-mmlab/mmdetection/tree/main/configs/rtmdet#classification). - `2024.01.13`
+- [x] Fit TF 2.16.- `2024.03.16`
+- [x] Port YOLOV8 segmentation models. - `2024.04.20`
+- [ ] ~[Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer)~.
+- [ ] ~[Github wongkinyiu/yolov9](https://github.com/wongkinyiu/yolov9)~.
 ## 2023.11.25 under working
 - [ ] ~Distillation training~.
 - [x] CLIP training using PyTorch and Tensorflow.
