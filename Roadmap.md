@@ -9,8 +9,6 @@
 - [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2024.04.20 under working
-- [x] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
-  - [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py). - `2024.02.28`
 - [x] Segment-all-model basic implementation.
   - [x] [Github ChaoningZhang/MobileSAM](https://github.com/ChaoningZhang/MobileSAM). - `2023.11.28`
   - [ ] ~[Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM)~.
@@ -18,6 +16,7 @@
   - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
 - [x] Port `CSPNeXt` from [Github open-mmlab/mmdetection/rtmdet](https://github.com/open-mmlab/mmdetection/tree/main/configs/rtmdet#classification). - `2024.01.13`
+- [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py) matching with [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics). - `2024.02.28`
 - [x] Fit TF 2.16.- `2024.03.16`
 - [x] Port YOLOV8 segmentation models. - `2024.04.20`
 - [ ] ~[Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer)~.
