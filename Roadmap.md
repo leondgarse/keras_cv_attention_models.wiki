@@ -12,6 +12,8 @@
   - [ ] ~[Github CASIA-IVA-Lab/FastSAM](https://github.com/CASIA-IVA-Lab/FastSAM)~.
   - [x] [Github mit-han-lab/efficientvit](https://github.com/mit-han-lab/efficientvit). - `2023.12.02`
   - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
+- [x] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2023.11.23`
+- [x] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.11.23`
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
 - [x] Port `CSPNeXt` from [Github open-mmlab/mmdetection/rtmdet](https://github.com/open-mmlab/mmdetection/tree/main/configs/rtmdet#classification). - `2024.01.13`
 - [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py) matching with [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics), also supporting using self defined dataset and validator. - `2024.02.28`
@@ -19,7 +21,7 @@
 - [x] Port YOLOV8 segmentation models. - `2024.04.20`
 - [ ] ~[Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer)~.
 - [ ] ~[Github wongkinyiu/yolov9](https://github.com/wongkinyiu/yolov9)~.
-## 2023.11.25 under working
+## 2023.11.20 under working
 - [ ] ~Distillation training~.
 - [x] CLIP training using PyTorch and Tensorflow.
   - [x] Basic CLIP training. - `2023.07.25`
@@ -37,13 +39,11 @@
 - [x] Port efficientvit_b L models. - `2023.09.24`
 - [x] Port Stable Diffusion v1.5 model. - `2023.09.27`
 - [x] Update for DDPM training results for both TF and Torch - `2023.11.16`
-- [x] Update from [Github NVlabs/GCVit](https://github.com/NVlabs/GCVit). - `2023.11.23`
-- [x] Update from [Github THU-MIG/RepViT](https://github.com/THU-MIG/RepViT). - `2023.11.23`
 - [ ] ~[Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer)~.
 - [ ] ~`grid_sample` and `deformable_conv` implementation~.
 - [ ] ~[Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py)~.
 - [ ] ~[Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)~.
-## 2023.07.25 under working
+## 2023.07.20 under working
 - [x] YOLOV8 COCO training using PyTorch.
   - [x] Port COCO and Imagenet models for prediction. - `2023.04.08`
   - [x] Model training using PyTorch and ultralytics dataset and validator. - `2023.04.27`
