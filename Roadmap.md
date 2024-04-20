@@ -14,7 +14,7 @@
   - [x] [Github xinghaochen/TinySAM](https://github.com/xinghaochen/TinySAM). - `2023.12.27`
 - [x] Port `LLaMA2_1B` from [Github jzhang38/TinyLlama](https://github.com/jzhang38/TinyLlama). - `2023.12.16`
 - [x] Port `CSPNeXt` from [Github open-mmlab/mmdetection/rtmdet](https://github.com/open-mmlab/mmdetection/tree/main/configs/rtmdet#classification). - `2024.01.13`
-- [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py) matching with [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics), supporting using self defined dataset and validator. - `2024.02.28`
+- [x] Add [torch_coco_train_script.py](https://github.com/leondgarse/keras_cv_attention_models/blob/main/torch_coco_train_script.py) matching with [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics), also supporting using self defined dataset and validator. - `2024.02.28`
 - [x] Fit TF 2.16.- `2024.03.16`
 - [x] Port YOLOV8 segmentation models. - `2024.04.20`
 - [ ] ~[Github AILab-CVC/GroupMixFormer](https://github.com/AILab-CVC/GroupMixFormer)~.
