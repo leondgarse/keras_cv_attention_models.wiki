@@ -1,4 +1,4 @@
-## Currently under working (Just run out of spare time...)
+## Currently under working
 - [ ] [Github ultralytics/ultralytics](https://github.com/ultralytics/ultralytics)
   - [ ] Model training using self defined dataset and validator.
   - [ ] Model training using TF.
