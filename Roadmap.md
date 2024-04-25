@@ -5,6 +5,7 @@
 - [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
 - [ ] Segment-all-model AutoMaskGenerator.
 - [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
+- [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2024.04.20 under working
 - [x] Segment-all-model basic implementation.
@@ -194,7 +195,6 @@
 - [ ] [Github idstcv/ZenNAS](https://github.com/idstcv/ZenNAS).
 - [ ] [Github huawei-noah/Efficient-AI-Backbones/vig_pytorch](https://github.com/huawei-noah/Efficient-AI-Backbones/tree/master/vig_pytorch).
 - [ ] [Github yolov6/models](https://github.com/meituan/YOLOv6/tree/main/yolov6/models).
-- [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github OpenGVLab/InternImage](https://github.com/OpenGVLab/InternImage).
 - [ ] [Github HVision-NKU/Conv2Former](https://github.com/HVision-NKU/Conv2Former).
 - [ ] [Github zhangzjn/EMO](https://github.com/zhangzjn/EMO).
