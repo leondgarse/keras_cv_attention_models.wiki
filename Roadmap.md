@@ -6,6 +6,7 @@
 - [ ] Segment-all-model AutoMaskGenerator.
 - [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
+- [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2024.04.20 under working
 - [x] Segment-all-model basic implementation.
@@ -42,7 +43,6 @@
 - [x] Update for DDPM training results for both TF and Torch - `2023.11.16`
 - [ ] ~[Github  open-mmlab/mmpretrain/riformer](https://github.com/open-mmlab/mmpretrain/tree/main/configs/riformer)~.
 - [ ] ~`grid_sample` and `deformable_conv` implementation~.
-- [ ] ~[Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py)~.
 - [ ] ~[Github FishAndWasabi/YOLO-MS](https://github.com/FishAndWasabi/YOLO-MS)~.
 ## 2023.07.20 under working
 - [x] YOLOV8 COCO training using PyTorch.
