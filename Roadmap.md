@@ -5,7 +5,7 @@
 - [ ] Basic text training for both TF and Torch. Extend to other format datasets like [Github  karpathy/llama2.c](https://github.com/karpathy/llama2.c/blob/master/train.py).
 - [ ] Segment-all-model AutoMaskGenerator.
 - [ ] [Github facebookresearch/DiT](https://github.com/facebookresearch/DiT) or [Github milmor/diffusion-transformer-keras](https://github.com/milmor/diffusion-transformer-keras).
-- [ ] [Github tensorflow/models MobileNetV4](https://github.com/tensorflow/models) or [Github jaiwei98/MobileNetV4-pytorch](https://github.com/jaiwei98/MobileNetV4-pytorch).
+- [ ] [Github tensorflow/models MobileNetV4](https://github.com/tensorflow/models/blob/master/official/vision/modeling/backbones/mobilenet.py) or [Github jaiwei98/MobileNetV4-pytorch](https://github.com/jaiwei98/MobileNetV4-pytorch).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
