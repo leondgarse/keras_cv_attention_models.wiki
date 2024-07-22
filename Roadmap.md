@@ -8,6 +8,7 @@
 - [ ] [Github tensorflow/models MobileNetV4](https://github.com/tensorflow/models/blob/master/official/vision/modeling/backbones/mobilenet.py) or [Github jaiwei98/MobileNetV4-pytorch](https://github.com/jaiwei98/MobileNetV4-pytorch).
 - [ ] [Github bytedance/next-vit](https://github.com/bytedance/next-vit).
 - [ ] [Github PaddlePaddle/pp_hgnet](https://github.com/PaddlePaddle/PaddleClas/blob/release/2.4/ppcls/arch/backbone/legendary_models/pp_hgnet.py).
+- [ ] [Github  microsoft/beit3](https://github.com/microsoft/unilm/tree/master/beit3).
 - [ ] [Other PyTorch Models](https://github.com/leondgarse/keras_cv_attention_models/wiki/Roadmap#other-pytorch-models).
 ## 2024.04.20 under working
 - [x] Segment-all-model basic implementation.
